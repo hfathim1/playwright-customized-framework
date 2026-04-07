@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@private/playwright-utils": "github:hfathim1/Automationrepo"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}
